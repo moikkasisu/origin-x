@@ -1,0 +1,1 @@
+Upload index.html and the music folder together, preserving the folder structure. Open the HTTPS address in Baidu and tap a crystal. No remote libraries or APIs. Test on the target mainland network before sharing. Music: simplified arrangements of public-domain melodies; sampled MIDI instruments, not live recordings.
